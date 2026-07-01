@@ -1,0 +1,103 @@
+/* Remove default spacing */
+
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Header */
+
+.header{
+
+    background:#2563eb;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px;
+}
+
+.header h1{
+
+    margin:0;
+
+    font-size:40px;
+}
+
+.header p{
+
+    margin-top:10px;
+
+    font-size:18px;
+}
+
+/* Navbar */
+
+.navbar{
+
+    background:#1e293b;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+}
+
+.navbar button{
+
+    background:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+}
+
+.navbar button{
+
+    background:#b2bed8;
+
+    color:rgb(13, 46, 167);
+}
+
+/* Body */
+
+.body{
+
+    background:white;
+
+    width:70%;
+
+    margin:40px auto;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+    box-shadow:0px 3px 10px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+
+.footer{
+
+    background:#1e293b;
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+}
